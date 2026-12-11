@@ -1,0 +1,54 @@
+{
+  "goal": "What were total sales in March, and what is 12% of that?",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What were total sales in March, and what is 12% of that?"
+    },
+    {
+      "role": "assistant",
+      "content": "Action: get_sales {\"month\": \"March\"}"
+    },
+    {
+      "role": "tool",
+      "content": "482000"
+    },
+    {
+      "role": "assistant",
+      "content": "Action: calculate {\"expression\": \"482000*0.12\"}"
+    },
+    {
+      "role": "tool",
+      "content": "57840.0"
+    },
+    {
+      "role": "assistant",
+      "content": "Final Answer: March sales were 482000 and 12% of that is 57840."
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "tool": "get_sales",
+      "duration_seconds": 1e-05,
+      "tokens": 100,
+      "observation": 482000
+    },
+    {
+      "step": 2,
+      "tool": "calculate",
+      "duration_seconds": 8.8e-05,
+      "tokens": 100,
+      "observation": 57840.0
+    },
+    {
+      "step": 3,
+      "tool": "Final Answer",
+      "duration_seconds": 0.0,
+      "tokens": 100,
+      "observation": "March sales were 482000 and 12% of that is 57840."
+    }
+  ],
+  "tokens_used": 300,
+  "status": "completed"
+}
